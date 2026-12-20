@@ -45,7 +45,7 @@ My name is **Dallin Williams**. BS Computer Science. Based in Dallas, TX 🌍
 
 <img src="assets/console.webp" alt="A shelf of game cartridges above a wood-panelled retro console, with Ben Bombs in front" width="100%" />
 
-Game console emulation software for the **Raspberry Pi 5**, built specifically to run games like Ben Bombs. Plug it into a TV, pick up a controller, and it boots to a shelf of cartridges. Pick one, put it in the machine, press start.
+Game console software for the **Raspberry Pi 5**, built specifically to run games like Ben Bombs. Plug it into a TV, pick up a controller, and it boots to a shelf of cartridges. Pick one, put it in the machine, press start.
 
 Ben Bombs is the first cartridge. Its arcade mode is reworked for a controller, with remappable buttons and a scoreboard that lives on the Pi. The source is private.
 
