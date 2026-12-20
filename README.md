@@ -4,10 +4,6 @@
 
 My name is **Dallin Williams**. BS Computer Science. Based in Dallas, TX 🌍
 
----
-##### "What we want is a machine that can learn from experience." – Alan Turing
----
-
 ## 🎮  What I have been building
 
 <table>
@@ -37,13 +33,23 @@ My name is **Dallin Williams**. BS Computer Science. Based in Dallas, TX 🌍
 </td>
 <td width="50%" valign="top">
 <a href="https://omniatempore.github.io/"><img src="assets/omnia-tempore.webp" alt="A night sky with the northern constellations drawn in" width="100%" /></a>
-<h3>✦ Omnia Tempore</h3>
-<p>A night sky with a lock on it. Everything behind it is encrypted, and only opens in your browser with the right password. If you have it, you already know.</p>
+<h3>🚩 Omnia Tempore</h3>
+<p>An online scavenger hunt, played like a CTF. The clues are hidden in the site itself, and each answer unlocks the next one. That is all the help you get.</p>
 <p><sub>JavaScript · CSS · GLSL · Python · Swift</sub></p>
-<p><a href="https://omniatempore.github.io/"><b>Visit</b></a> &nbsp;·&nbsp; <a href="https://github.com/omniatempore">GitHub</a></p>
+<p><a href="https://omniatempore.github.io/"><b>Play</b></a> &nbsp;·&nbsp; <a href="https://github.com/omniatempore">GitHub</a></p>
 </td>
 </tr>
 </table>
+
+## 🕹  The console
+
+<img src="assets/console.webp" alt="A shelf of game cartridges above a wood-panelled retro console, with Ben Bombs in front" width="100%" />
+
+Game console emulation software for the **Raspberry Pi 5**, built specifically to run games like Ben Bombs. Plug it into a TV, pick up a controller, and it boots to a shelf of cartridges. Pick one, put it in the machine, press start.
+
+Ben Bombs is the first cartridge. Its arcade mode is reworked for a controller, with remappable buttons and a scoreboard that lives on the Pi. The source is private.
+
+<sub>JavaScript · C++ · WebAssembly · Node.js · Shell · Raspberry Pi OS</sub>
 
 ## 🛠  Technologies and tools I use
 
